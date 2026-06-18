@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+*.log
+.DS_Store
+
+# Local editor / assistant state
+.claude/
+
+# Reference projects we studied — not ours to redistribute (see CREDITS.md)
+references/
